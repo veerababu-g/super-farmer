@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Smart Farmer AI",
+  "description": "An AI-powered digital farming partner providing crop diagnosis, market analysis, soil testing, and expert advice to farmers.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
